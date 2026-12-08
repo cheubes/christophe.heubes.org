@@ -111,10 +111,10 @@ a:hover {
   .hero-gallery-nav {
     display: flex;
     justify-content: center;
-    gap: 1.2rem;
+    gap: clamp(0.6rem, 3vw, 1.2rem);
 
     a {
-      font-size: 2.2rem;
+      font-size: clamp(1.5rem, 8vw, 2.2rem);
       line-height: 1;
       opacity: 0.75;
       transition: opacity 0.2s ease, transform 0.2s ease;

@@ -48,4 +48,5 @@ Shared by every page of the site, see "Footer" in `style-guide.md`.
 ## Responsive
 
 - Hero: `background-attachment: fixed` disabled below 768 px (see `style-guide.md`), to avoid the rendering artifacts this property causes on mobile.
+- Hero icon navigation: icon size and spacing in fluid sizes (`clamp()`), so that the seven icons always fit on a single line, down to a 320 px wide screen.
 - Cinematic bands: height in viewport units with a fixed minimum (300 px), always full width; title and call-to-action text in fluid sizes (`clamp()`) to stay readable on small screens.
