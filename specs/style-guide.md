@@ -78,6 +78,7 @@ Note: the header actually includes the same seven links as the hero (four sectio
 - **Left**: social network links (circular portrait to `christophe.heubes.com`, Font Awesome icons Instagram ×2, Goodreads).
 - **Center**: Creative Commons CC0 1.0 public domain dedication (two Font Awesome Brands icons: `fa-creative-commons`, `fa-creative-commons-zero`, followed by the text "CC0 1.0"), linking to the CC0 `deed.fr` or `deed.en` depending on the current language.
 - **Right**: language switcher, one link per language available for the current page (shared `ref`, see `data-model.md`), displayed as a flag emoji (🇫🇷/🇬🇧) with an explicit `aria-label`.
+- The three blocks stay on a single line, vertically centered, down to a 320 px wide screen: below 576 px, the spacing between the social network icons is halved (`ms-2` instead of `ms-3`).
 
 ### Photo gallery grid (tiles)
 
