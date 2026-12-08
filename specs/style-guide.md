@@ -59,7 +59,7 @@ No custom spacing scale: Bootstrap 5's grid and utility classes (`container-flui
 
 ### Cinematic bands (home)
 
-- One band per section (galleries, technical drawings, sister sites), full width, 50% of the viewport height (minimum 300 px), background image with `object-fit: cover` (see "Images" below for the recommended ratio).
+- One band per section (galleries, technical drawings, sister sites), full width, at least 50% of the viewport height (minimum 300 px) but growing with its content so that nothing is clipped (narrow screen, enlarged text), background image with `object-fit: cover` (see "Images" below for the recommended ratio).
 - Semi-transparent dark overlay (`rgba(0, 0, 0, 0.50)`), slightly darkened on hover for external links.
 - Centered content: uppercase title (Raleway 600, `letter-spacing: 0.15em`), description (Ubuntu, `@text`, max width 600 px), call-to-action text in `@gold` ("Voir la galerie →" / "Visiter →" for external links, and their English equivalents).
 - On hover: slight zoom of the background image (`scale(1.04)`), lighter overlay darkening.

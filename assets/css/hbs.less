@@ -154,13 +154,14 @@ a:hover {
 .gallery-band {
   position: relative;
   width: 100%;
-  height: 50vh;
-  min-height: 300px;
+  min-height: max(50vh, 300px);
   overflow: hidden;
-  display: block;
+  display: grid;
   text-decoration: none;
 
   .gallery-band-img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -169,8 +170,8 @@ a:hover {
   }
 
   .gallery-band-overlay {
-    position: absolute;
-    inset: 0;
+    position: relative;
+    min-width: 0;
     background: rgba(0, 0, 0, 0.50);
     display: flex;
     flex-direction: column;
@@ -183,12 +184,15 @@ a:hover {
 
   .gallery-band-title {
     font-family: 'Raleway', sans-serif;
-    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-size: clamp(1.5rem, 4vw, 3rem);
     font-weight: 600;
     letter-spacing: 0.15em;
     text-transform: uppercase;
     color: @text;
     margin-bottom: 0.75rem;
+    max-width: 100%;
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 
   .gallery-band-desc {
